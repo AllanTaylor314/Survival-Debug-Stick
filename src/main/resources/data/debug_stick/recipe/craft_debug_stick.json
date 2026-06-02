@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GH",
+    "SG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "H": "minecraft:heart_of_the_sea",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "minecraft:debug_stick",
+    "count": 1
+  }
+}
