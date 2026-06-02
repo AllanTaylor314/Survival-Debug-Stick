@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "kiwi.allantaylor.survivaldebugstick.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DebugStickItemMixin",
+    "ServerPlayerGameModeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
